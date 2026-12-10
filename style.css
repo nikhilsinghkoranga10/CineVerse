@@ -181,27 +181,6 @@ footer {
     padding: 15px;
 }
 
-/* Mobile Screen */
-@media (max-width: 900px) {
-    nav {
-        flex-direction: column;
-    }
-
-    .search-box {
-        width: 90%;
-        max-width: 350px;
-    }
-
-    .menu {
-        text-align: center;
-    }
-
-    .menu a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    .hero h1 {
-        font-size: 28px;
-    }
+h2{
+    color: red;
 }
