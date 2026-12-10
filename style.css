@@ -1,0 +1,207 @@
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101010;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    background-color: #000000;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h2 {
+    color: red;
+    margin: 0;
+}
+
+/* Search Bar */
+.search-box {
+    display: flex;
+    width: 300px;
+    border: 1px solid red;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #222222;
+    color: white;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    border-radius: 0;
+}
+
+.search-box button:hover {
+    background-color: darkred;
+}
+
+/* Navigation Links */
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+/* Home Hero */
+.hero {
+    background-color: #181818;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: red;
+}
+
+.hero p {
+    color: #cccccc;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: darkred;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: red;
+}
+
+/* Page Heading */
+.page-heading {
+    background-color: #181818;
+    padding: 45px 20px;
+}
+
+.page-heading h1 {
+    color: red;
+    font-size: 35px;
+}
+
+/* Containers */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Category Cards */
+.category-card {
+    background-color: #1c1c1c;
+    width: 250px;
+    padding: 25px;
+    border: 1px solid #333333;
+    border-radius: 8px;
+}
+
+.category-card h3 {
+    color: red;
+}
+
+/* Movie, Anime and Series Cards */
+.card {
+    background-color: #1c1c1c;
+    width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #333333;
+    text-align: left;
+}
+
+.card h3 {
+    color: red;
+}
+
+.card p {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* Poster */
+.poster {
+    height: 300px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Contact */
+#contact {
+    background-color: #181818;
+}
+
+/* Footer */
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Screen */
+@media (max-width: 900px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .menu {
+        text-align: center;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
